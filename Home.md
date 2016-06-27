@@ -20,5 +20,5 @@ We are always looking for more volunteers to help with coding, write documentati
 ## Getting Started ##
 
 Download the latest version (available on the right), or choose from previous available versions on the download page.
-Find out how to install and run the emulator on the [Getting Started](https://github.com/dborth/fceugx/wiki/GettingStarted) page.
+Find out how to install and run the emulator on the [Getting Started](https://github.com/dborth/fceugx/wiki/Getting-Started) page.
 You can also [checkout](https://github.com/dborth/fceugx/) the latest revision and [compile](https://github.com/dborth/fceugx/wiki/Compiling) it yourself.
