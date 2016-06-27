@@ -1,6 +1,6 @@
 # Setup & Installation #
 
-Download the latest version from the [Downloads page](https://github.com/dborth/fceugx/downloads/list).
+Download the latest version from the [releases page](https://github.com/dborth/fceugx/releases).
 
 ## Wii ##
 
