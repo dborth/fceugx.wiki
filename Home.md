@@ -4,16 +4,25 @@ FCE Ultra GX is an NES emulator based on [FCEUX](http://www.fceux.com). With it 
 We are always looking for more volunteers to help with coding, write documentation, translations, or anything.  Contact us if you wish to help.
 
 ## Features ##
-  * Wiimote, Nunchuk, Classic, and Gamecube controller support
-  * iNES, FDS, VS, UNIF, and NSF ROM support
-  * 1-4 Player support
-  * Zapper support
-  * RAM / State saving support
-  * Custom controller configurations
-  * SD, USB, DVD, SMB, Zip, and 7z support
-  * Cheat support (.CHT files)
-  * IPS/UPS/PPF automatic patching support
-  * NES Compatibility Based on FCEUX 2.2.0+ (rev 2818)
+* Wiimote, Nunchuk, Classic, Wii U Pro, and Gamecube controller support
+* Wii U GamePad support (requires homebrew injection into Wii U VC title)
+* iNES, FDS, VS, UNIF, and NSF ROM support
+* 1-4 Player Support
+* Zapper support
+* Auto Load/Save Game States and RAM
+* Custom controller configurations
+* SD, USB, DVD, SMB, Zip, and 7z support
+* Custom controller configurations
+* 16:9 widescreen support
+* Original/filtered/unfiltered video modes
+* Video filters - hq2x, Scale2x, Scanlines, 2xBR, DDT
+* Turbo Mode - up to 2x the normal speed
+* Cheat support (.CHT files and Game Genie)
+* Artwork (artwork, cover or screenshot) support
+* Famicom 3D System support
+* IPS/UPS automatic patching support
+* NES Compatibility Based on FCEUX 2.6.6+ (git d339f1f)
+* Open Source!
 
 ## Getting Started ##
 
